@@ -1,8 +1,6 @@
-## Welcome to the TVersity Media Servers Wiki
+## Welcome to the TVersity Media Server Wiki
 
-The TVersity Media Server stream personal and web media, including premium web content, from your PC to TV and mobile (via DLNA / Web).
-
-The TVersity Screen Server mirror your PC screen, including full-screen games, videos and ANY web content, to TV and mobile (via DLNA / Web).
+[TVersity Media Server](http://tversity.com/) is a [DLNA media server software](http://tversity.com/) designed for streaming video, audio and images to your DLNA device (including game consoles, smart TVs, Blu-ray players, and Roku), to mobile devices and to Chromecast. It also supports [web content](http://tversity.com/support/premium-websites/) including Adobe Flash based content, Podcasts, RSS feeds and more.
 
 ## Getting started with TVersity ##
 

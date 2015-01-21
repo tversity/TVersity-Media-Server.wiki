@@ -1,4 +1,4 @@
-Welcome to the TVersity-Media-Server wiki!
+## Welcome to the TVersity Media Server Wiki
 
 [TVersity Media Server](http://tversity.com/) is a [DLNA media server software](http://tversity.com/) designed for streaming video, audio and images to your DLNA device (including game consoles, smart TVs, Blu-ray players, and Roku), to mobile devices and to Chromecast. It also supports [web content](http://tversity.com/support/premium-websites/) including Adobe Flash based content, Podcasts, RSS feeds and more.
 

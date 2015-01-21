@@ -20,5 +20,5 @@
 * [[TVersity RSS extensions]]
 
 ## For Developers ##
-* [[TVersity Server HTTP Query API|http://ronenmiz.github.com/TVersity/Server_API/group___h_t_t_p___q_u_e_r_y___a_p_i.html]]
+* [[TVersity Server HTTP Query API|http://tversity.github.io/TVersity-Media-Server/Server_API/group___h_t_t_p___q_u_e_r_y___a_p_i.html]]
 * [[Content Directory Metadata]]
